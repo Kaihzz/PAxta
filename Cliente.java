@@ -9,9 +9,9 @@ public class Cliente {
 	private double saldo = 0.0;
 	
 	//métodos
-	public void Cliente (String nom, String fpc, double sal) {
+	public Cliente (String nom, String cf, double sal) {
 		this.nome = nom;
-		this.cpf = fpc;
+		this.cpf = cf;
 		this.saldo = sal;
 	}
 
